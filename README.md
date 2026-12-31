@@ -1,9 +1,12 @@
 # [PS1] 북두의권 세기말 구세주 전설 한글패치
 
+> **패치 파일은 블로그에서 배포합니다.**
+> **▶ 다운로드: https://dwyn.tistory.com/9**
+
 플레이스테이션 **북두의권 세기말 구세주 전설**(北斗の拳 世紀末救世主伝説) 한글패치입니다. PS1 실기에서 구동하는 것을 목표로 작업했습니다.
 
 - 블로그 소개글: https://dwyn.tistory.com/9
-- 최신 버전 다운로드: [Releases](../../releases/latest)
+- 최신 버전 다운로드: [블로그](https://dwyn.tistory.com/9)
 - 버그 제보: [Issues → 버그 제보](../../issues/new/choose)
 <!-- - 후원: https://litt.ly/dwyn -->
 
@@ -15,7 +18,7 @@
 
 ## 적용 방법
 
-1. [Releases](../../releases/latest)에서 패치 파일을 받습니다.
+1. [블로그](https://dwyn.tistory.com/9)에서 패치 파일을 받습니다.
 2. 직접 가지고 계신 원본 이미지의 **Track 1 bin 파일**에 패치를 적용합니다.
    - PC 프로그램: Delta Patcher, xdelta UI 등 (파일이 커서 웹 패처보다 PC 프로그램을 권장합니다)
 3. Track 2 bin과 cue 파일은 그대로 둡니다. 패치된 Track 1 파일 이름을 바꿨다면 cue 파일 안의 Track 1 파일 이름도 같이 고쳐 주세요.
@@ -33,4 +36,4 @@
 - 원본 파일 이름: `Hokuto no Ken - Seikimatsu Kyuuseishu Densetsu (Japan) (Track 1).bin`
 - Track 2(오디오 트랙)는 패치하지 않습니다.
 
-> 이 저장소에는 패치 파일만 있습니다. 게임 이미지나 패치를 적용한 이미지는 배포하지 않으며, 요청에도 응하지 않습니다.
+> 패치 파일은 블로그에서만 배포합니다. 게임 이미지나 패치를 적용한 이미지는 배포하지 않으며, 요청에도 응하지 않습니다.
